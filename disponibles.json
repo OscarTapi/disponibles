@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:34",
+ "generado": "2026-12-13T13:54",
  "whatsapp": "34613583861",
  "unidades": [
   {
@@ -26,27 +26,6 @@
     "assets/fotos/ALI-02-H4-2.jpg",
     "assets/fotos/ALI-02-H4-3.jpg"
    ]
-  },
-  {
-   "codigo": "ALI-10-H5",
-   "tipo": "habitacion",
-   "ciudad": "Alicante",
-   "zona": "",
-   "calle": "Av. Alcoy",
-   "precio": 250.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-31",
-   "estado": "proximamente",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
   },
   {
    "codigo": "ELC-04-H4",
@@ -89,7 +68,7 @@
     "Sin mascotas ni menores",
     "Se requiere estabilidad laboral"
    ],
-   "nota": "Balcón",
+   "nota": "Balcon",
    "portada": null,
    "video": null,
    "fotos": []
@@ -158,48 +137,6 @@
    "fotos": []
   },
   {
-   "codigo": "ELC-02-H1",
-   "tipo": "habitacion",
-   "ciudad": "Elche",
-   "zona": "",
-   "calle": "C/ Espronceda",
-   "precio": 270.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-31",
-   "estado": "proximamente",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
-   "codigo": "ELC-07-H1",
-   "tipo": "habitacion",
-   "ciudad": "Elche",
-   "zona": "",
-   "calle": "C/ Juan Caracena Miralles",
-   "precio": 290.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-31",
-   "estado": "proximamente",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
    "codigo": "ELD-03-H6",
    "tipo": "habitacion",
    "ciudad": "Elda",
@@ -223,15 +160,15 @@
    ]
   },
   {
-   "codigo": "ELD-02-H2",
+   "codigo": "NOV-01-H3",
    "tipo": "habitacion",
-   "ciudad": "Elda",
+   "ciudad": "Novelda",
    "zona": "",
-   "calle": "C/ Rosales",
-   "precio": 275.0,
+   "calle": "C/ Lluís Vives",
+   "precio": 285.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-15",
-   "estado": "proximamente",
+   "disponible_desde": "2026-12-13",
+   "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
     "Padrón desde el primer día",
@@ -244,44 +181,33 @@
    "fotos": []
   },
   {
-   "codigo": "FOR-17",
-   "tipo": "piso",
-   "ciudad": "Formentera del Segura",
+   "codigo": "SPO-02-H1",
+   "tipo": "habitacion",
+   "ciudad": "Santa Pola",
    "zona": "",
-   "calle": "C/ Región de Murcia",
-   "precio": 580.0,
-   "gastos": null,
-   "disponible_desde": "2026-12-16",
-   "estado": "proximamente",
-   "condiciones": [],
-   "nota": "1 habitación, patio, balcón. Libre el 15",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
-   "codigo": "FOR-08",
-   "tipo": "piso",
-   "ciudad": "Formentera del Segura",
-   "zona": "",
-   "calle": "Av. de la Constitución",
-   "precio": 630.0,
-   "gastos": null,
-   "disponible_desde": "2026-12-22",
-   "estado": "proximamente",
-   "condiciones": [],
+   "calle": "C/ Yecla",
+   "precio": 290.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-13",
+   "estado": "disponible",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
    "nota": "",
    "portada": null,
    "video": null,
    "fotos": []
   },
   {
-   "codigo": "NOV-01-H3",
+   "codigo": "SPO-02-H2",
    "tipo": "habitacion",
-   "ciudad": "Novelda",
+   "ciudad": "Santa Pola",
    "zona": "",
-   "calle": "C/ Lluís Vives",
-   "precio": 285.0,
+   "calle": "C/ Yecla",
+   "precio": 300.0,
    "gastos": 55,
    "disponible_desde": "2026-12-13",
    "estado": "disponible",
@@ -339,85 +265,6 @@
    "fotos": [
     "assets/fotos/SVR-03.jpg"
    ]
-  },
-  {
-   "codigo": "SVR-04",
-   "tipo": "piso",
-   "ciudad": "San Vicente del Raspeig",
-   "zona": "",
-   "calle": "C/ Cottolengo",
-   "precio": 1500.0,
-   "gastos": null,
-   "disponible_desde": "2026-12-22",
-   "estado": "proximamente",
-   "condiciones": [],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
-   "codigo": "SPO-02-H1",
-   "tipo": "habitacion",
-   "ciudad": "Santa Pola",
-   "zona": "",
-   "calle": "C/ Yecla",
-   "precio": 290.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-13",
-   "estado": "disponible",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
-   "codigo": "SPO-02-H2",
-   "tipo": "habitacion",
-   "ciudad": "Santa Pola",
-   "zona": "",
-   "calle": "C/ Yecla",
-   "precio": 300.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-13",
-   "estado": "disponible",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
-   "codigo": "SPO-01-H3",
-   "tipo": "habitacion",
-   "ciudad": "Santa Pola",
-   "zona": "",
-   "calle": "C/ San Antonio",
-   "precio": 300.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-31",
-   "estado": "proximamente",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
   },
   {
    "codigo": "TOR-06-H4",
@@ -612,6 +459,159 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Cama 105",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "ELD-02-H2",
+   "tipo": "habitacion",
+   "ciudad": "Elda",
+   "zona": "",
+   "calle": "C/ Rosales",
+   "precio": 275.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-15",
+   "estado": "proximamente",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "FOR-17",
+   "tipo": "piso",
+   "ciudad": "Formentera del Segura",
+   "zona": "",
+   "calle": "C/ Región de Murcia",
+   "precio": 580.0,
+   "gastos": null,
+   "disponible_desde": "2026-12-16",
+   "estado": "proximamente",
+   "condiciones": [],
+   "nota": "1 Habitacion, Patio, Balcon Libre el 15",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "FOR-08",
+   "tipo": "piso",
+   "ciudad": "Formentera del Segura",
+   "zona": "",
+   "calle": "Av. de la Constitución",
+   "precio": 630.0,
+   "gastos": null,
+   "disponible_desde": "2026-12-22",
+   "estado": "proximamente",
+   "condiciones": [],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "SVR-04",
+   "tipo": "piso",
+   "ciudad": "San Vicente del Raspeig",
+   "zona": "",
+   "calle": "C/ Cottolengo",
+   "precio": 1500.0,
+   "gastos": null,
+   "disponible_desde": "2026-12-22",
+   "estado": "proximamente",
+   "condiciones": [],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "ALI-10-H5",
+   "tipo": "habitacion",
+   "ciudad": "Alicante",
+   "zona": "",
+   "calle": "Av. Alcoy",
+   "precio": 250.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-31",
+   "estado": "proximamente",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "ELC-02-H1",
+   "tipo": "habitacion",
+   "ciudad": "Elche",
+   "zona": "",
+   "calle": "C/ Espronceda",
+   "precio": 270.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-31",
+   "estado": "proximamente",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "ELC-07-H1",
+   "tipo": "habitacion",
+   "ciudad": "Elche",
+   "zona": "",
+   "calle": "C/ Juan Caracena Miralles",
+   "precio": 290.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-31",
+   "estado": "proximamente",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "SPO-01-H3",
+   "tipo": "habitacion",
+   "ciudad": "Santa Pola",
+   "zona": "",
+   "calle": "C/ San Antonio",
+   "precio": 300.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-31",
+   "estado": "proximamente",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
    "portada": null,
    "video": null,
    "fotos": []
