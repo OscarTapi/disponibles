@@ -41,6 +41,12 @@ main{max-width:1240px;margin:auto;padding:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .media{aspect-ratio:4/3;background:var(--soft);position:relative;display:grid;place-items:center}
 .media img,.media video{width:100%;height:100%;object-fit:cover;object-position:center 65%}
+.slides{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;scroll-snap-align:center}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.92);color:var(--deep);font-size:22px;line-height:1;display:grid;place-items:center;box-shadow:0 1px 4px rgba(0,0,0,.25);cursor:pointer}
+.nav.prev{left:10px}.nav.next{right:10px}
+.cnt{position:absolute;bottom:10px;right:10px;background:rgba(13,42,29,.8);color:#fff;font-size:12px;font-weight:600;padding:3px 9px;border-radius:8px}
 .ph{display:grid;justify-items:center;gap:6px;color:var(--green);font-size:14px;font-weight:500}
 .ph svg{width:64px;height:64px}
 .badge{position:absolute;top:10px;left:10px;background:var(--deep);color:#fff;font:600 13px Montserrat,sans-serif;padding:4px 10px;border-radius:8px}
@@ -140,8 +146,11 @@ const card = u => {
   const piso = u.tipo === 'piso';
   const d = parse(u.disponible_desde);
   const ya = d <= hoy;
+  const fotos = (u.fotos && u.fotos.length) ? u.fotos : (u.portada ? [u.portada] : []);
   const media = u.video ? `<video src="${esc(u.video)}" controls preload="none" poster="${esc(u.portada || '')}"></video>`
-    : u.portada ? `<img src="${esc(u.portada)}" alt="" loading="lazy">` : PH;
+    : fotos.length > 1 ? `<div class="slides">${fotos.map((f, i) => `<img src="${esc(f)}" alt="Foto ${i + 1} de ${fotos.length}" loading="lazy">`).join('')}</div>`
+      + `<button type="button" class="nav prev" aria-label="Foto anterior">‹</button><button type="button" class="nav next" aria-label="Foto siguiente">›</button><span class="cnt">1/${fotos.length}</span>`
+    : fotos.length ? `<img src="${esc(fotos[0])}" alt="" loading="lazy">` : PH;
   const precio = u.precio ? `${eur(u.precio)}<small> /mes${u.gastos ? ` + ${u.gastos} € gastos por persona` : ''}</small>` : '<span class="ask">Precio a consultar</span>';
   const msg = encodeURIComponent(`Hola, me interesa ${piso ? 'el piso' : 'la habitación'} ${u.codigo}`);
   const rev = [u._fuente === 'solo_homming' && 'NO PÚBLICA', u._revisar, u._precio_origen === 'estimado' && 'precio estimado (sin contrato previo)', u._precio_origen === 'sin_precio' && 'sin precio en Homming', u._media_nota && 'foto: ' + u._media_nota].filter(Boolean);
@@ -174,6 +183,17 @@ $('cities').addEventListener('click', e => {
   ciudad = b.dataset.c; chips(); render();
   try { history.replaceState(null, '', ciudad ? '#' + slug(ciudad) : location.pathname + location.search); } catch {}
 });
+$('grid').addEventListener('click', e => {
+  const b = e.target.closest('.nav'); if (!b) return;
+  const sl = b.parentElement.querySelector('.slides');
+  const n = sl.children.length, i = Math.round(sl.scrollLeft / sl.clientWidth);
+  const j = (i + (b.classList.contains('next') ? 1 : -1) + n) % n;
+  sl.scrollTo({left: j * sl.clientWidth, behavior: 'smooth'});
+});
+$('grid').addEventListener('scroll', e => {
+  const sl = e.target; if (!sl.classList || !sl.classList.contains('slides')) return;
+  sl.parentElement.querySelector('.cnt').textContent = `${Math.round(sl.scrollLeft / sl.clientWidth) + 1}/${sl.children.length}`;
+}, true);
 ['estado', 'tipo', 'pmax', 'fecha'].forEach(id => $(id).addEventListener('change', render));
 addEventListener('hashchange', () => { fromUrl(); chips(); render(); });
 
