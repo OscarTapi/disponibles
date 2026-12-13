@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disponibles CMEI</title>
+<meta name="claude:search" content="Catálogo móvil de habitaciones y pisos en alquiler disponibles de una gestora inmobiliaria. Se filtra por ciudad, tipo, precio máximo y fecha de entrada, y cada ficha tiene un botón para escribir por WhatsApp. Diseño en verde oscuro con tarjetas de fotos, al estilo de un portal de alquiler.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1a13);--ink:light-dark(#0f1f17,#e8f1ec);--mut:light-dark(#4f6359,#a3b8ad);
+--deep:#0d2a1d;--green:light-dark(#1f6b43,#3fae6a);--acc:#3fae6a;--line:light-dark(#dfe8e2,#1e3a2c);
+--card:light-dark(#ffffff,#112419);--soft:light-dark(#eef5f0,#16301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+header{background:var(--deep);color:#fff}
+.top{max-width:1240px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top img{height:44px;width:auto;background:#fff;border-radius:8px;padding:3px 6px}
+.top .contact{margin-inline-start:auto;font-size:13px;opacity:.85;text-align:end;line-height:1.4}
+.top .contact a{text-decoration:none}
+.hero{max-width:1240px;margin:auto;padding:18px 16px 22px}
+.hero h1{font-size:clamp(28px,6vw,44px);font-weight:700}
+.hero p{margin:6px 0 0;color:#cfe3d7;max-width:60ch}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.fwrap{max-width:1240px;margin:auto;padding:10px 16px;display:grid;gap:8px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media(max-width:520px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+label{font-size:13px;color:var(--mut);display:grid;gap:2px}
+select,input{font:16px Inter,sans-serif;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);width:100%}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+main{max-width:1240px;margin:auto;padding:16px}
+.count{color:var(--mut);font-size:14px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.media{aspect-ratio:4/3;background:var(--soft);position:relative;display:grid;place-items:center}
+.media img,.media video{width:100%;height:100%;object-fit:cover;object-position:center 65%}
+.ph{display:grid;justify-items:center;gap:6px;color:var(--green);font-size:14px;font-weight:500}
+.ph svg{width:64px;height:64px}
+.badge{position:absolute;top:10px;left:10px;background:var(--deep);color:#fff;font:600 13px Montserrat,sans-serif;padding:4px 10px;border-radius:8px}
+.tag{position:absolute;top:10px;right:10px;background:#fff;color:var(--deep);font-size:13px;font-weight:600;padding:4px 10px;border-radius:8px}
+.tag.soon{background:var(--acc);color:#05170d}
+.body{padding:14px 16px 16px;display:grid;gap:8px;flex:1}
+.body h3{font-size:19px;font-weight:600}
+.where{color:var(--mut);font-size:14px;margin-top:-4px}
+.price{font:700 26px Montserrat,sans-serif;color:var(--green)}
+.price small{font:500 14px Inter,sans-serif;color:var(--mut)}
+.price .ask{font-size:20px}
+ul.cond{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+ul.cond li{font-size:13px;background:var(--soft);padding:3px 9px;border-radius:12px}
+.when{font-size:14px}
+.wa{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;background:var(--green);color:#fff;text-decoration:none;font:600 16px Inter,sans-serif}
+.wa svg{width:20px;height:20px}
+.rev{display:none;font-size:13px;background:#fff3c4;color:#4a3a00;border-radius:8px;padding:6px 10px}
+body.revision .rev{display:block}
+.empty{padding:40px 0;text-align:center;color:var(--mut)}
+footer{background:var(--deep);color:#cfe3d7;font-size:13px;margin-top:24px}
+footer div{max-width:1240px;margin:auto;padding:16px}
+@media(max-width:520px){.top img{height:36px}.hero{padding:8px 16px 16px}.hero h1{font-size:26px}.hero p{font-size:15px}.row{gap:6px}select,input{padding:0 6px;font-size:15px}label{font-size:12px}.filters{position:static}.chips{position:sticky;top:0}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <img src="assets/logo-cmei.png" alt="CMEI Real Estate">
+    <div class="contact"><a href="tel:+34613583861">+34 613 583 861</a><br><a href="mailto:info@cmei.es">info@cmei.es</a></div>
+  </div>
+  <div class="hero">
+    <h1>Habitaciones y pisos disponibles</h1>
+    <p>Elige el que te encaje y escríbenos por WhatsApp con su código. Te respondemos con fotos, visita y requisitos.</p>
+  </div>
+</header>
+
+<section class="filters" aria-label="Filtros">
+  <div class="fwrap">
+    <div class="chips" id="cities" role="group" aria-label="Ciudad"></div>
+    <div class="row">
+      <label>Disponibilidad
+        <select id="estado"><option value="">Todo</option><option value="ya">Disponible</option><option value="pronto">Próximamente</option></select>
+      </label>
+      <label>Tipo
+        <select id="tipo"><option value="">Todo</option><option value="habitacion">Habitación</option><option value="piso">Piso completo</option></select>
+      </label>
+      <label>Precio máx.
+        <select id="pmax"><option value="">Sin límite</option><option>250</option><option>300</option><option>350</option><option>400</option><option>600</option><option>800</option><option>1000</option></select>
+      </label>
+      <label>Entrar antes del
+        <input type="date" id="fecha">
+      </label>
+    </div>
+  </div>
+</section>
+
+<main>
+  <p class="count" id="count">Cargando disponibles…</p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer><div>CMEI Real Estate · Elche · <span id="gen"></span><br>Precios orientativos. Las habitaciones incluyen aparte 55 €/mes de gastos (agua, luz, internet y limpieza).</div></footer>
+
+<script>
+{
+let CIUDADES = ['Elche', 'Alicante', 'Torrevieja', 'San Vicente del Raspeig', 'Elda'];
+const WA = '34613583861';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
+const hoy = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
+const parse = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const fmt = d => d.toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
+const eur = n => n.toLocaleString('es-ES', {maximumFractionDigits: 0}) + ' €';
+const PH = '<div class="ph"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 54V14l20-6v46M38 22h10v32M12 54h42M24 20h6M24 28h6M24 36h6M24 44h6"/></svg>Fotos próximamente</div>';
+const WAI = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>';
+
+const $ = id => document.getElementById(id);
+let data = [], ciudad = '';
+
+// ?ciudad=elche en la web real; #elche dentro del visor de Claude. #revision muestra avisos internos.
+const q = new URLSearchParams(location.search);
+const fromUrl = () => {
+  const h = location.hash.slice(1);
+  document.body.classList.toggle('revision', h === 'revision' || q.has('revision'));
+  const c = q.get('ciudad') || h;
+  const k = slug(c || '');
+  ciudad = k ? CIUDADES.find(x => slug(x) === k || slug(x).startsWith(k)) || '' : '';
+};
+
+const chips = () => {
+  $('cities').innerHTML = ['', ...CIUDADES].map(c =>
+    `<button type="button" data-c="${esc(c)}" aria-pressed="${c === ciudad}">${c ? esc(c) : 'Todas'}</button>`).join('');
+};
+
+const card = u => {
+  const piso = u.tipo === 'piso';
+  const d = parse(u.disponible_desde);
+  const ya = d <= hoy;
+  const media = u.video ? `<video src="${esc(u.video)}" controls preload="none" poster="${esc(u.portada || '')}"></video>`
+    : u.portada ? `<img src="${esc(u.portada)}" alt="" loading="lazy">` : PH;
+  const precio = u.precio ? `${eur(u.precio)}<small> /mes${u.gastos ? ` + ${u.gastos} € gastos` : ''}</small>` : '<span class="ask">Precio a consultar</span>';
+  const msg = encodeURIComponent(`Hola, me interesa ${piso ? 'el piso' : 'la habitación'} ${u.codigo}`);
+  const rev = [u._fuente === 'solo_homming' && 'NO PÚBLICA', u._revisar, u._precio_origen === 'estimado' && 'precio estimado (sin contrato previo)', u._precio_origen === 'sin_precio' && 'sin precio en Homming', u._media_nota && 'foto: ' + u._media_nota].filter(Boolean);
+  return `<article class="card">
+    <div class="media">${media}<span class="badge">${esc(u.codigo)}</span><span class="tag${ya ? '' : ' soon'}">${ya ? 'Disponible' : 'Próximamente'}</span></div>
+    <div class="body">
+      <h3>${piso ? 'Piso completo' : 'Habitación'}</h3>
+      <div class="where">${u.calle ? esc(u.calle) + ', ' : ''}${esc(u.ciudad)}${u.zona ? ' · ' + esc(u.zona) : ''}</div>
+      <div class="price">${precio}</div>
+      ${u.nota ? `<div class="when">${esc(u.nota)}</div>` : ''}
+      <div class="when">Entrada: <b>${ya ? 'inmediata' : 'a partir del ' + esc(fmt(d))}</b></div>
+      ${u.condiciones?.length ? `<ul class="cond">${u.condiciones.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}
+      ${rev.length ? `<div class="rev">Revisar: ${esc(rev.join(' · '))}</div>` : ''}
+      <a class="wa" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">${WAI}Me interesa</a>
+    </div></article>`;
+};
+
+const render = () => {
+  const est = $('estado').value, tipo = $('tipo').value, pmax = +$('pmax').value || Infinity, f = $('fecha').value ? parse($('fecha').value) : null;
+  const list = data.filter(u => (!ciudad || u.ciudad === ciudad) && (!tipo || u.tipo === tipo)
+    && (!est || (est === 'ya') === (parse(u.disponible_desde) <= hoy))
+    && (pmax === Infinity || (u.precio && u.precio <= pmax)) && (!f || parse(u.disponible_desde) <= f));
+  $('count').textContent = list.length ? `${list.length} ${list.length === 1 ? 'opción' : 'opciones'}${ciudad ? ' en ' + ciudad : ''}` : '';
+  $('grid').innerHTML = list.length ? list.map(card).join('')
+    : `<p class="empty">Ahora mismo no hay nada con estos filtros. Escríbenos por <a href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp</a> y te avisamos cuando quede algo libre.</p>`;
+};
+
+$('cities').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  ciudad = b.dataset.c; chips(); render();
+  try { history.replaceState(null, '', ciudad ? '#' + slug(ciudad) : location.pathname + location.search); } catch {}
+});
+['estado', 'tipo', 'pmax', 'fecha'].forEach(id => $(id).addEventListener('change', render));
+addEventListener('hashchange', () => { fromUrl(); chips(); render(); });
+
+fromUrl(); chips();
+fetch('disponibles.json').then(r => r.json()).then(j => {
+  const rev = document.body.classList.contains('revision');
+  data = (j.unidades || []).filter(u => rev || u._fuente !== 'solo_homming');
+  data.sort((x, y) => x.disponible_desde.localeCompare(y.disponible_desde) || x.codigo.localeCompare(y.codigo));
+  const orden = ['Elche', 'Alicante', 'Torrevieja', 'San Vicente del Raspeig', 'Elda'];
+  CIUDADES = [...new Set(data.map(u => u.ciudad))].sort((a, b) => ((orden.indexOf(a) + 1 || 99) - (orden.indexOf(b) + 1 || 99)) || a.localeCompare(b, 'es'));
+  fromUrl(); chips();
+  const g = new Date(j.generado);
+  $('gen').textContent = isNaN(g) ? '' : 'Actualizado el ' + g.toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
+  render();
+}).catch(() => { $('count').textContent = 'No se ha podido cargar el listado. Escríbenos por WhatsApp al +34 613 583 861.'; });
+}
+</script>
+</body>
+</html>
