@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:02",
+ "generado": "2026-12-13T13:30",
  "whatsapp": "34613583861",
  "unidades": [
   {
@@ -51,7 +51,7 @@
    "zona": "",
    "calle": "C/ Conrado del Campo",
    "precio": 325.0,
-   "gastos": 110,
+   "gastos": 55,
    "disponible_desde": "2026-12-13",
    "estado": "disponible",
    "condiciones": [
@@ -456,7 +456,7 @@
    "zona": "",
    "calle": "C/ Joaquín Chapaprieta",
    "precio": 330.0,
-   "gastos": 110,
+   "gastos": 55,
    "disponible_desde": "2026-12-13",
    "estado": "disponible",
    "condiciones": [
@@ -561,7 +561,7 @@
    "zona": "",
    "calle": "C/ Canalejas",
    "precio": 450.0,
-   "gastos": 110,
+   "gastos": 55,
    "disponible_desde": "2026-12-13",
    "estado": "disponible",
    "condiciones": [

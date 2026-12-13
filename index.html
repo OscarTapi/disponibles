@@ -103,7 +103,7 @@ footer div{max-width:1240px;margin:auto;padding:16px}
   <div class="grid" id="grid"></div>
 </main>
 
-<footer><div>CMEI Real Estate · Elche · <span id="gen"></span><br>Precios orientativos. Las habitaciones incluyen aparte 55 €/mes de gastos (agua, luz, internet y limpieza).</div></footer>
+<footer><div>CMEI Real Estate · Elche · <span id="gen"></span><br>Precios orientativos. En las habitaciones se suman 55 €/mes de gastos por persona (agua, luz, internet y limpieza).</div></footer>
 
 <script>
 {
@@ -142,7 +142,7 @@ const card = u => {
   const ya = d <= hoy;
   const media = u.video ? `<video src="${esc(u.video)}" controls preload="none" poster="${esc(u.portada || '')}"></video>`
     : u.portada ? `<img src="${esc(u.portada)}" alt="" loading="lazy">` : PH;
-  const precio = u.precio ? `${eur(u.precio)}<small> /mes${u.gastos ? ` + ${u.gastos} € gastos` : ''}</small>` : '<span class="ask">Precio a consultar</span>';
+  const precio = u.precio ? `${eur(u.precio)}<small> /mes${u.gastos ? ` + ${u.gastos} € gastos por persona` : ''}</small>` : '<span class="ask">Precio a consultar</span>';
   const msg = encodeURIComponent(`Hola, me interesa ${piso ? 'el piso' : 'la habitación'} ${u.codigo}`);
   const rev = [u._fuente === 'solo_homming' && 'NO PÚBLICA', u._revisar, u._precio_origen === 'estimado' && 'precio estimado (sin contrato previo)', u._precio_origen === 'sin_precio' && 'sin precio en Homming', u._media_nota && 'foto: ' + u._media_nota].filter(Boolean);
   return `<article class="card">
