@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:54",
+ "generado": "2026-12-13T15:21",
  "whatsapp": "34613583861",
  "unidades": [
   {
@@ -490,7 +490,7 @@
    "ciudad": "Formentera del Segura",
    "zona": "",
    "calle": "C/ Región de Murcia",
-   "precio": 580.0,
+   "precio": 600.0,
    "gastos": null,
    "disponible_desde": "2026-12-16",
    "estado": "proximamente",
@@ -506,7 +506,7 @@
    "ciudad": "Formentera del Segura",
    "zona": "",
    "calle": "Av. de la Constitución",
-   "precio": 630.0,
+   "precio": 650.0,
    "gastos": null,
    "disponible_desde": "2026-12-22",
    "estado": "proximamente",
