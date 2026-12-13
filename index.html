@@ -148,7 +148,7 @@ const card = u => {
   return `<article class="card">
     <div class="media">${media}<span class="badge">${esc(u.codigo)}</span><span class="tag${ya ? '' : ' soon'}">${ya ? 'Disponible' : 'Próximamente'}</span></div>
     <div class="body">
-      <h3>${piso ? 'Piso completo' : 'Habitación'}</h3>
+      <h3>${piso ? 'Piso completo' : 'Habitación' + ((u.codigo.match(/-H(\d+)$/) || [])[1] ? ' ' + u.codigo.match(/-H(\d+)$/)[1] : '')}</h3>
       <div class="where">${u.calle ? esc(u.calle) + ', ' : ''}${esc(u.ciudad)}${u.zona ? ' · ' + esc(u.zona) : ''}</div>
       <div class="price">${precio}</div>
       ${u.nota ? `<div class="when">${esc(u.nota)}</div>` : ''}
