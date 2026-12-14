@@ -27,8 +27,8 @@ header{background:var(--deep);color:#fff}
 .hero p{margin:6px 0 0;color:#cfe3d7;max-width:60ch}
 .filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .fwrap{max-width:1240px;margin:auto;padding:10px 16px;display:grid;gap:8px}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-.chips button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:2px}
+.chips button{flex:none;min-height:36px;padding:0 13px;white-space:nowrap;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 @media(max-width:520px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -68,7 +68,7 @@ body.revision .rev{display:block}
 .empty{padding:40px 0;text-align:center;color:var(--mut)}
 footer{background:var(--deep);color:#cfe3d7;font-size:13px;margin-top:24px}
 footer div{max-width:1240px;margin:auto;padding:16px}
-@media(max-width:520px){.top img{height:36px}.hero{padding:8px 16px 16px}.hero h1{font-size:26px}.hero p{font-size:15px}.row{gap:6px}select,input{padding:0 6px;font-size:15px}label{font-size:12px}.filters{position:static}.chips{position:sticky;top:0}}
+@media(max-width:520px){.top img{height:36px}.hero{padding:8px 16px 16px}.hero h1{font-size:26px}.hero p{font-size:15px}.row{gap:6px}select,input{padding:0 6px;font-size:15px}label{font-size:12px}.filters{position:static}.chips button{min-height:34px;padding:0 11px;font-size:13px}}
 @media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-2px)}}
 </style>
 </head>
@@ -76,7 +76,7 @@ footer div{max-width:1240px;margin:auto;padding:16px}
 <header>
   <div class="top">
     <img src="assets/logo-cmei.png" alt="CMEI Real Estate">
-    <div class="contact"><a href="tel:+34613583861">+34 613 583 861</a><br><a href="mailto:info@cmei.es">info@cmei.es</a></div>
+    <div class="contact"><a href="tel:+34695439984">+34 695 439 984</a><br><a href="mailto:info@cmei.es">info@cmei.es</a></div>
   </div>
   <div class="hero">
     <h1>Habitaciones y pisos disponibles</h1>
@@ -114,7 +114,7 @@ footer div{max-width:1240px;margin:auto;padding:16px}
 <script>
 {
 let CIUDADES = ['Elche', 'Alicante', 'Torrevieja', 'San Vicente del Raspeig', 'Elda'];
-const WA = '34613583861';
+const WA = '34695439984';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const hoy = (() => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
@@ -208,7 +208,7 @@ fetch('disponibles.json').then(r => r.json()).then(j => {
   const g = new Date(j.generado);
   $('gen').textContent = isNaN(g) ? '' : 'Actualizado el ' + g.toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
   render();
-}).catch(() => { $('count').textContent = 'No se ha podido cargar el listado. Escríbenos por WhatsApp al +34 613 583 861.'; });
+}).catch(() => { $('count').textContent = 'No se ha podido cargar el listado. Escríbenos por WhatsApp al +34 695 439 984.'; });
 }
 </script>
 </body>
