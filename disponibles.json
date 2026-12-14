@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:38",
+ "generado": "2026-12-14T12:39",
  "whatsapp": "34695439984",
  "unidades": [
   {
@@ -69,9 +69,15 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Balcon",
-   "portada": null,
+   "portada": "assets/fotos/ELC-16-H1-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/ELC-16-H1-1.jpg",
+    "assets/fotos/ELC-16-H1-2.jpg",
+    "assets/fotos/ELC-16-cocina.jpg",
+    "assets/fotos/ELC-16-bano.jpg",
+    "assets/fotos/ELC-16-lavadero.jpg"
+   ]
   },
   {
    "codigo": "ELC-16-H4",
@@ -90,9 +96,15 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "",
-   "portada": null,
+   "portada": "assets/fotos/ELC-16-H4-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/ELC-16-H4-1.jpg",
+    "assets/fotos/ELC-16-H4-2.jpg",
+    "assets/fotos/ELC-16-cocina.jpg",
+    "assets/fotos/ELC-16-bano.jpg",
+    "assets/fotos/ELC-16-lavadero.jpg"
+   ]
   },
   {
    "codigo": "ELC-16-H5",
@@ -111,9 +123,16 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "",
-   "portada": null,
+   "portada": "assets/fotos/ELC-16-H5-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/ELC-16-H5-1.jpg",
+    "assets/fotos/ELC-16-H5-2.jpg",
+    "assets/fotos/ELC-16-H5-3.jpg",
+    "assets/fotos/ELC-16-cocina.jpg",
+    "assets/fotos/ELC-16-bano.jpg",
+    "assets/fotos/ELC-16-lavadero.jpg"
+   ]
   },
   {
    "codigo": "ELC-16-H6",
@@ -132,9 +151,15 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "",
-   "portada": null,
+   "portada": "assets/fotos/ELC-16-H6-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/ELC-16-H6-1.jpg",
+    "assets/fotos/ELC-16-H6-2.jpg",
+    "assets/fotos/ELC-16-cocina.jpg",
+    "assets/fotos/ELC-16-bano.jpg",
+    "assets/fotos/ELC-16-lavadero.jpg"
+   ]
   },
   {
    "codigo": "ELD-02-H2",
