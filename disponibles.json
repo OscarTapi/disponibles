@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T07:29",
+ "generado": "2026-12-18T16:59",
  "whatsapp": "34695439984",
  "unidades": [
   {
@@ -190,7 +190,7 @@
    "ciudad": "Formentera del Segura",
    "zona": "",
    "calle": "C/ Región de Murcia",
-   "precio": 600.0,
+   "precio": 580.0,
    "gastos": null,
    "disponible_desde": "2026-12-18",
    "estado": "disponible",
@@ -270,27 +270,6 @@
    "zona": "",
    "calle": "C/ Alcalde Germán Páez",
    "precio": 300.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-18",
-   "estado": "disponible",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": null,
-   "video": null,
-   "fotos": []
-  },
-  {
-   "codigo": "TOR-02-H1",
-   "tipo": "habitacion",
-   "ciudad": "Torrevieja",
-   "zona": "",
-   "calle": "C/ San Pascual",
-   "precio": 310.0,
    "gastos": 55,
    "disponible_desde": "2026-12-18",
    "estado": "disponible",
