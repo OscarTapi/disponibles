@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T16:59",
+ "generado": "2026-12-18T17:02",
  "whatsapp": "34695439984",
  "unidades": [
   {
@@ -178,10 +178,15 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Pareja",
-   "portada": "assets/fotos/ELD-03.jpg",
+   "portada": "assets/fotos/ELD-03-H8-1.jpg",
    "video": null,
    "fotos": [
-    "assets/fotos/ELD-03.jpg"
+    "assets/fotos/ELD-03-H8-1.jpg",
+    "assets/fotos/ELD-03-H8-2.jpg",
+    "assets/fotos/ELD-03-cocina.jpg",
+    "assets/fotos/ELD-03-cocina-2.jpg",
+    "assets/fotos/ELD-03-bano.jpg",
+    "assets/fotos/ELD-03-lavadero.jpg"
    ]
   },
   {
@@ -217,9 +222,17 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "",
-   "portada": null,
+   "portada": "assets/fotos/NOV-01-H3-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/NOV-01-H3-1.jpg",
+    "assets/fotos/NOV-01-H3-2.jpg",
+    "assets/fotos/NOV-01-H3-3.jpg",
+    "assets/fotos/NOV-01-cocina.jpg",
+    "assets/fotos/NOV-01-cocina-2.jpg",
+    "assets/fotos/NOV-01-bano.jpg",
+    "assets/fotos/NOV-01-galeria.jpg"
+   ]
   },
   {
    "codigo": "SPO-02-H1",
@@ -324,9 +337,18 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Cama 105",
-   "portada": null,
+   "portada": "assets/fotos/VIL-01-H1-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/VIL-01-H1-1.jpg",
+    "assets/fotos/VIL-01-H1-2.jpg",
+    "assets/fotos/VIL-01-cocina.jpg",
+    "assets/fotos/VIL-01-cocina-2.jpg",
+    "assets/fotos/VIL-01-bano-1.jpg",
+    "assets/fotos/VIL-01-bano-1b.jpg",
+    "assets/fotos/VIL-01-bano-2.jpg",
+    "assets/fotos/VIL-01-bano-2b.jpg"
+   ]
   },
   {
    "codigo": "VIL-01-H2",
@@ -345,9 +367,19 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Cama 105",
-   "portada": null,
+   "portada": "assets/fotos/VIL-01-H2-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/VIL-01-H2-1.jpg",
+    "assets/fotos/VIL-01-H2-2.jpg",
+    "assets/fotos/VIL-01-H2-3.jpg",
+    "assets/fotos/VIL-01-cocina.jpg",
+    "assets/fotos/VIL-01-cocina-2.jpg",
+    "assets/fotos/VIL-01-bano-1.jpg",
+    "assets/fotos/VIL-01-bano-1b.jpg",
+    "assets/fotos/VIL-01-bano-2.jpg",
+    "assets/fotos/VIL-01-bano-2b.jpg"
+   ]
   },
   {
    "codigo": "VIL-01-H3",
@@ -366,9 +398,18 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Cama 135, pareja",
-   "portada": null,
+   "portada": "assets/fotos/VIL-01-H3-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/VIL-01-H3-1.jpg",
+    "assets/fotos/VIL-01-H3-2.jpg",
+    "assets/fotos/VIL-01-cocina.jpg",
+    "assets/fotos/VIL-01-cocina-2.jpg",
+    "assets/fotos/VIL-01-bano-1.jpg",
+    "assets/fotos/VIL-01-bano-1b.jpg",
+    "assets/fotos/VIL-01-bano-2.jpg",
+    "assets/fotos/VIL-01-bano-2b.jpg"
+   ]
   },
   {
    "codigo": "VIL-01-H4",
@@ -387,9 +428,18 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Nevera, cama 135, pareja",
-   "portada": null,
+   "portada": "assets/fotos/VIL-01-H4-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/VIL-01-H4-1.jpg",
+    "assets/fotos/VIL-01-H4-2.jpg",
+    "assets/fotos/VIL-01-cocina.jpg",
+    "assets/fotos/VIL-01-cocina-2.jpg",
+    "assets/fotos/VIL-01-bano-1.jpg",
+    "assets/fotos/VIL-01-bano-1b.jpg",
+    "assets/fotos/VIL-01-bano-2.jpg",
+    "assets/fotos/VIL-01-bano-2b.jpg"
+   ]
   },
   {
    "codigo": "VIL-01-H5",
@@ -408,9 +458,18 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "Cama 105",
-   "portada": null,
+   "portada": "assets/fotos/VIL-01-H5-1.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/VIL-01-H5-1.jpg",
+    "assets/fotos/VIL-01-H5-2.jpg",
+    "assets/fotos/VIL-01-cocina.jpg",
+    "assets/fotos/VIL-01-cocina-2.jpg",
+    "assets/fotos/VIL-01-bano-1.jpg",
+    "assets/fotos/VIL-01-bano-1b.jpg",
+    "assets/fotos/VIL-01-bano-2.jpg",
+    "assets/fotos/VIL-01-bano-2b.jpg"
+   ]
   }
  ]
 }
