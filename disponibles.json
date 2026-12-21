@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T07:20",
+ "generado": "2026-12-21T07:47",
  "whatsapp": "34695439984",
  "unidades": [
   {
@@ -10,7 +10,7 @@
    "calle": "C/ Victoriano Ximénez de Couder",
    "precio": 320.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -35,7 +35,7 @@
    "calle": "C/ Conrado del Campo",
    "precio": 325.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -61,7 +61,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 345.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -95,7 +95,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 315.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -129,7 +129,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -164,7 +164,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -198,7 +198,7 @@
    "calle": "C/ Pi y Margall",
    "precio": 260.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -227,6 +227,35 @@
    ]
   },
   {
+   "codigo": "FOR-08",
+   "tipo": "piso",
+   "ciudad": "Formentera del Segura",
+   "zona": "",
+   "calle": "Av. de la Constitución",
+   "precio": 650.0,
+   "gastos": null,
+   "disponible_desde": "2026-12-21",
+   "estado": "disponible",
+   "condiciones": [],
+   "nota": "",
+   "portada": "assets/fotos/d-1kYbnQpScinUxj69sPf_Kwn3M51pzXIvY-2ffd42ba.jpg",
+   "video": null,
+   "fotos": [
+    "assets/fotos/d-1kYbnQpScinUxj69sPf_Kwn3M51pzXIvY-2ffd42ba.jpg",
+    "assets/fotos/d-1kA9fA38M79IaVh4mDHwRxbQyLsKaBSMo-abe32f67.jpg",
+    "assets/fotos/d-1rYyyo10Ih53_9rl4mzmqmdjJjiVto3X3-bc9b3f75.jpg",
+    "assets/fotos/d-1YN6PSZpxzvyB08TFkdvwxq1TkKFHhttL-d135b0f4.jpg",
+    "assets/fotos/d-14deWD8qJ1ti5jeq78ZCFcrG9pBkEkE-5-fa40eeb2.jpg",
+    "assets/fotos/d-1A5k9uG-zSi2RY5W8YOi2S5fCH1VJlbMM-3f37453f.jpg",
+    "assets/fotos/d-1Kn1ravcGEat5n4hboJV5KCOiJ6vvV5WB-0d3c9bea.jpg",
+    "assets/fotos/d-1G6y8DJpICFXj9NlwBgxmk-fl4c64JSz4-577696b6.jpg",
+    "assets/fotos/d-1LJQPpSVGUV1Zgvc-Gt63WXpnCGIrRfwi-9c9b09dc.jpg",
+    "assets/fotos/d-1ia2p-VNTxrqp4N630R9WN3_X0ybi1-CK-36801830.jpg",
+    "assets/fotos/d-1g8dXPn1JqhYMY7GhYbpKQAdNGROe_4PT-602013cc.jpg",
+    "assets/fotos/d-1Emzyl_-0BGBA9IPT-oQNinLAkr8MNRhG-a4e91860.jpg"
+   ]
+  },
+  {
    "codigo": "FOR-17",
    "tipo": "piso",
    "ciudad": "Formentera del Segura",
@@ -234,7 +263,7 @@
    "calle": "C/ Región de Murcia",
    "precio": 580.0,
    "gastos": null,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [],
    "nota": "1 Habitacion, Patio, Balcon Libre el 15",
@@ -263,7 +292,7 @@
    "calle": "C/ Lluís Vives",
    "precio": 285.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -292,7 +321,7 @@
    "calle": "C/ Yecla",
    "precio": 290.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -317,7 +346,7 @@
    "calle": "C/ Yecla",
    "precio": 300.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -343,7 +372,7 @@
    "calle": "C/ Alcalde Germán Páez",
    "precio": 300.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -363,6 +392,22 @@
    ]
   },
   {
+   "codigo": "SVR-04",
+   "tipo": "piso",
+   "ciudad": "San Vicente del Raspeig",
+   "zona": "",
+   "calle": "C/ Cottolengo",
+   "precio": 1500.0,
+   "gastos": null,
+   "disponible_desde": "2026-12-21",
+   "estado": "disponible",
+   "condiciones": [],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
    "codigo": "TOR-06-H4",
    "tipo": "habitacion",
    "ciudad": "Torrevieja",
@@ -370,7 +415,7 @@
    "calle": "Av. Dr. Gregorio Marañón",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -395,7 +440,7 @@
    "calle": "C/ Canalejas",
    "precio": 400.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -425,7 +470,7 @@
    "calle": "C/ Canalejas",
    "precio": 425.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -456,7 +501,7 @@
    "calle": "C/ Canalejas",
    "precio": 425.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -486,7 +531,7 @@
    "calle": "C/ Canalejas",
    "precio": 450.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -516,7 +561,7 @@
    "calle": "C/ Canalejas",
    "precio": 390.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-20",
+   "disponible_desde": "2026-12-21",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
