@@ -1,32 +1,7 @@
 {
- "generado": "2026-12-21T07:47",
+ "generado": "2026-12-22T07:33",
  "whatsapp": "34695439984",
  "unidades": [
-  {
-   "codigo": "ALI-02-H4",
-   "tipo": "habitacion",
-   "ciudad": "Alicante",
-   "zona": "",
-   "calle": "C/ Victoriano Ximénez de Couder",
-   "precio": 320.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-21",
-   "estado": "disponible",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": "assets/fotos/d-1ebfKRkZ6YJAHQxSb1aEkLhn9pjAzcn5E-d31cd3fb.jpg",
-   "video": null,
-   "fotos": [
-    "assets/fotos/d-1ebfKRkZ6YJAHQxSb1aEkLhn9pjAzcn5E-d31cd3fb.jpg",
-    "assets/fotos/d-1eXuNHP8tZSSd6WJUhb_JN9GkUAhHGdGb-eeee444e.jpg",
-    "assets/fotos/d-1eNbz0ZO5p06oWWrftmt88rBkRF_WFZLL-bf42898f.jpg"
-   ]
-  },
   {
    "codigo": "ELC-04-H4",
    "tipo": "habitacion",
@@ -35,7 +10,7 @@
    "calle": "C/ Conrado del Campo",
    "precio": 325.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -61,7 +36,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 345.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -95,7 +70,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 315.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -129,7 +104,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -164,7 +139,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -198,7 +173,7 @@
    "calle": "C/ Pi y Margall",
    "precio": 260.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -234,7 +209,7 @@
    "calle": "Av. de la Constitución",
    "precio": 650.0,
    "gastos": null,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [],
    "nota": "",
@@ -263,7 +238,7 @@
    "calle": "C/ Región de Murcia",
    "precio": 580.0,
    "gastos": null,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [],
    "nota": "1 Habitacion, Patio, Balcon Libre el 15",
@@ -292,7 +267,7 @@
    "calle": "C/ Lluís Vives",
    "precio": 285.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -314,31 +289,6 @@
    ]
   },
   {
-   "codigo": "SPO-02-H1",
-   "tipo": "habitacion",
-   "ciudad": "Santa Pola",
-   "zona": "",
-   "calle": "C/ Yecla",
-   "precio": 290.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-21",
-   "estado": "disponible",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": "assets/fotos/d-1IpTLf3Zc4yRVXOVwUzszcsZiB9kMSgrX-54a3766c.jpg",
-   "video": null,
-   "fotos": [
-    "assets/fotos/d-1IpTLf3Zc4yRVXOVwUzszcsZiB9kMSgrX-54a3766c.jpg",
-    "assets/fotos/d-1_s_-wFgCmbV-jowar3ew62Kof72ly2M4-db148896.jpg",
-    "assets/fotos/d-10Bz6aq_6_ZNY52vl8fLxreMu_Nbs9hyS-624c6d5b.jpg"
-   ]
-  },
-  {
    "codigo": "SPO-02-H2",
    "tipo": "habitacion",
    "ciudad": "Santa Pola",
@@ -346,7 +296,7 @@
    "calle": "C/ Yecla",
    "precio": 300.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -365,6 +315,33 @@
    ]
   },
   {
+   "codigo": "SPO-03-H1",
+   "tipo": "habitacion",
+   "ciudad": "Santa Pola",
+   "zona": "",
+   "calle": "C/ Cruz",
+   "precio": 330.0,
+   "gastos": 55,
+   "disponible_desde": "2026-12-22",
+   "estado": "disponible",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": "assets/fotos/d-12LczK7DDp9WUfhQvefq6fddiNdJVNlnA-a2f549f0.jpg",
+   "video": null,
+   "fotos": [
+    "assets/fotos/d-12LczK7DDp9WUfhQvefq6fddiNdJVNlnA-a2f549f0.jpg",
+    "assets/fotos/d-1plj9Gd9CoFM6ND80BK0h3oTHFcLRNLB9-97543c62.jpg",
+    "assets/fotos/d-1fIABWu7IQZn5XyH_GIIARXHiV5mxLNUb-aff9a4ae.jpg",
+    "assets/fotos/d-1XVHLcUiyhSqFV5kJY4xYxSEnTDuF9vvJ-01ed518c.jpg",
+    "assets/fotos/d-1IAdjRV6fdp1vXMNN4j8HKtS-4dELy-fS-53325287.jpg"
+   ]
+  },
+  {
    "codigo": "SPP-01-H3",
    "tipo": "habitacion",
    "ciudad": "San Pedro del Pinatar",
@@ -372,7 +349,7 @@
    "calle": "C/ Alcalde Germán Páez",
    "precio": 300.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -399,7 +376,7 @@
    "calle": "C/ Cottolengo",
    "precio": 1500.0,
    "gastos": null,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [],
    "nota": "",
@@ -413,9 +390,9 @@
    "ciudad": "Torrevieja",
    "zona": "",
    "calle": "Av. Dr. Gregorio Marañón",
-   "precio": 330.0,
+   "precio": 290.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -433,6 +410,90 @@
    ]
   },
   {
+   "codigo": "TOR-23-H1",
+   "tipo": "habitacion",
+   "ciudad": "Torrevieja",
+   "zona": "",
+   "calle": "C/ Mar Baltico",
+   "precio": null,
+   "gastos": 55,
+   "disponible_desde": "2026-12-22",
+   "estado": "disponible",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "TOR-23-H2",
+   "tipo": "habitacion",
+   "ciudad": "Torrevieja",
+   "zona": "",
+   "calle": "C/ Mar Baltico",
+   "precio": null,
+   "gastos": 55,
+   "disponible_desde": "2026-12-22",
+   "estado": "disponible",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "TOR-23-H3",
+   "tipo": "habitacion",
+   "ciudad": "Torrevieja",
+   "zona": "",
+   "calle": "C/ Mar Baltico",
+   "precio": null,
+   "gastos": 55,
+   "disponible_desde": "2026-12-22",
+   "estado": "disponible",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
+   "codigo": "TOR-23-H4",
+   "tipo": "habitacion",
+   "ciudad": "Torrevieja",
+   "zona": "",
+   "calle": "C/ Mar Baltico",
+   "precio": null,
+   "gastos": 55,
+   "disponible_desde": "2026-12-22",
+   "estado": "disponible",
+   "condiciones": [
+    "Posibilidad de parejas",
+    "Padrón desde el primer día",
+    "Sin mascotas ni menores",
+    "Se requiere estabilidad laboral"
+   ],
+   "nota": "",
+   "portada": null,
+   "video": null,
+   "fotos": []
+  },
+  {
    "codigo": "VIL-01-H1",
    "tipo": "habitacion",
    "ciudad": "Villajoyosa",
@@ -440,7 +501,7 @@
    "calle": "C/ Canalejas",
    "precio": 400.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -470,7 +531,7 @@
    "calle": "C/ Canalejas",
    "precio": 425.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -501,7 +562,7 @@
    "calle": "C/ Canalejas",
    "precio": 425.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -531,7 +592,7 @@
    "calle": "C/ Canalejas",
    "precio": 450.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -561,7 +622,7 @@
    "calle": "C/ Canalejas",
    "precio": 390.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-21",
+   "disponible_desde": "2026-12-22",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
