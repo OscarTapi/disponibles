@@ -78,7 +78,7 @@ footer div{max-width:1240px;margin:auto;padding:16px}
   </div>
   <div class="hero">
     <h1>Habitaciones y pisos disponibles</h1>
-    <p>Elige el que te encaje y escríbenos por WhatsApp con su código. Te respondemos con fotos, visita y requisitos.</p>
+    <p>Elige el que te encaje y escríbenos por WhatsApp desde su botón. Te respondemos con fotos, visita y requisitos.</p>
   </div>
 </header>
 
@@ -144,12 +144,14 @@ const card = u => {
       + `<button type="button" class="nav prev" aria-label="Foto anterior">‹</button><button type="button" class="nav next" aria-label="Foto siguiente">›</button><span class="cnt">1/${fotos.length}</span>`
     : fotos.length ? `<img src="${esc(fotos[0])}" alt="" loading="lazy">` : PH;
   const precio = u.precio ? `${eur(u.precio)}<small> /mes${u.gastos ? ` + ${u.gastos} € gastos por persona` : ''}</small>` : '<span class="ask">Precio a consultar</span>';
-  const msg = encodeURIComponent(`Hola, me interesa ${piso ? 'el piso' : 'la habitación'} ${u.codigo}`);
+  const hab = (u.codigo.match(/-H(\d+)$/) || [])[1];
+  // el código es solo interno: al cliente se le habla por calle, ciudad y precio
+  const msg = encodeURIComponent(`Hola, me interesa ${piso ? 'el piso' : 'la habitación' + (hab ? ' ' + hab : '')} ${u.calle ? 'de ' + u.calle + ', ' : 'de '}${u.ciudad}${u.precio ? ` (${eur(u.precio)}/mes)` : ''}`);
   const rev = [u._fuente === 'solo_homming' && 'NO PÚBLICA', u._revisar, u._precio_origen === 'estimado' && 'precio estimado (sin contrato previo)', u._precio_origen === 'sin_precio' && 'sin precio en Homming', u._media_nota && 'foto: ' + u._media_nota].filter(Boolean);
   return `<article class="card">
-    <div class="media">${media}<span class="badge">${esc(u.codigo)}</span><span class="tag">Disponible</span></div>
+    <div class="media">${media}<span class="tag">Disponible</span></div>
     <div class="body">
-      <h3>${piso ? 'Piso completo' : 'Habitación' + ((u.codigo.match(/-H(\d+)$/) || [])[1] ? ' ' + u.codigo.match(/-H(\d+)$/)[1] : '')}</h3>
+      <h3>${piso ? 'Piso completo' : 'Habitación' + (hab ? ' ' + hab : '')}</h3>
       <div class="where">${u.calle ? esc(u.calle) + ', ' : ''}${esc(u.ciudad)}${u.zona ? ' · ' + esc(u.zona) : ''}</div>
       <div class="price">${precio}</div>
       ${u.nota ? `<div class="when">${esc(u.nota)}</div>` : ''}
