@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T07:34",
+ "generado": "2026-12-23T18:33",
  "whatsapp": "34695439984",
  "unidades": [
   {
@@ -212,7 +212,7 @@
    "disponible_desde": "2026-12-23",
    "estado": "disponible",
    "condiciones": [],
-   "nota": "",
+   "nota": "2 Habitaciones , Piscina , Ascensor",
    "portada": "assets/fotos/d-1kYbnQpScinUxj69sPf_Kwn3M51pzXIvY-2ffd42ba.jpg",
    "video": null,
    "fotos": [
@@ -241,7 +241,7 @@
    "disponible_desde": "2026-12-23",
    "estado": "disponible",
    "condiciones": [],
-   "nota": "1 Habitacion, Patio, Balcon Libre el 15",
+   "nota": "1 Habitacion, Piscina , Solarium Privado",
    "portada": "assets/fotos/d-1kwNrLpEOZ-Ob8fh7vK0rxWxKBNWgtZcH-d8dd8462.jpg",
    "video": null,
    "fotos": [
@@ -330,7 +330,7 @@
     "Sin mascotas ni menores",
     "Se requiere estabilidad laboral"
    ],
-   "nota": "",
+   "nota": "Balcon, Parejas",
    "portada": "assets/fotos/d-12LczK7DDp9WUfhQvefq6fddiNdJVNlnA-a2f549f0.jpg",
    "video": null,
    "fotos": [
@@ -339,33 +339,6 @@
     "assets/fotos/d-1fIABWu7IQZn5XyH_GIIARXHiV5mxLNUb-aff9a4ae.jpg",
     "assets/fotos/d-1XVHLcUiyhSqFV5kJY4xYxSEnTDuF9vvJ-01ed518c.jpg",
     "assets/fotos/d-1IAdjRV6fdp1vXMNN4j8HKtS-4dELy-fS-53325287.jpg"
-   ]
-  },
-  {
-   "codigo": "SPP-01-H3",
-   "tipo": "habitacion",
-   "ciudad": "San Pedro del Pinatar",
-   "zona": "",
-   "calle": "C/ Alcalde Germán Páez",
-   "precio": 300.0,
-   "gastos": 55,
-   "disponible_desde": "2026-12-23",
-   "estado": "disponible",
-   "condiciones": [
-    "Posibilidad de parejas",
-    "Padrón desde el primer día",
-    "Sin mascotas ni menores",
-    "Se requiere estabilidad laboral"
-   ],
-   "nota": "",
-   "portada": "assets/fotos/d-1K8iDFEBLjy8YSEg81W78cpWdevnOv6md-b6b97161.jpg",
-   "video": null,
-   "fotos": [
-    "assets/fotos/d-1K8iDFEBLjy8YSEg81W78cpWdevnOv6md-b6b97161.jpg",
-    "assets/fotos/d-16xJwGbA1VdzlGql7b5TYx5JSUv8EzTkh-08835940.jpg",
-    "assets/fotos/d-1f5vKePJ2Q01ZrDTkJz8ao61krUW7jK4n-752b5236.jpg",
-    "assets/fotos/d-1HcoGtAJwTZsMl6zVfTWKqcSZWQbAH0O--3efb0f2e.jpg",
-    "assets/fotos/d-1piI2QV3V60UThEvCz3ZpYTBtzk21JsQE-731b0797.jpg"
    ]
   },
   {
@@ -410,9 +383,12 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "",
-   "portada": null,
+   "portada": "assets/fotos/d-1mPWSkHf-4OlelUr14o4pmh7N-QYnM9-P-13261ef6.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/d-1mPWSkHf-4OlelUr14o4pmh7N-QYnM9-P-13261ef6.jpg",
+    "assets/fotos/d-1rmTcN7_HWhFQW4x2vqHh_bPkOjg5XuwV-c724b2fa.jpg"
+   ]
   },
   {
    "codigo": "TOR-23-H2",
@@ -430,10 +406,13 @@
     "Sin mascotas ni menores",
     "Se requiere estabilidad laboral"
    ],
-   "nota": "",
-   "portada": null,
+   "nota": "Nevera Privada",
+   "portada": "assets/fotos/d-1R5pY29lM2_iQ7GJwdQ2gSgFcA8pB2FJ7-8482ad45.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/d-1R5pY29lM2_iQ7GJwdQ2gSgFcA8pB2FJ7-8482ad45.jpg",
+    "assets/fotos/d-1_OD-1chkpb6MliH2w4hFivJaGxbOQ18G-f63bdd9b.jpg"
+   ]
   },
   {
    "codigo": "TOR-23-H3",
@@ -451,10 +430,13 @@
     "Sin mascotas ni menores",
     "Se requiere estabilidad laboral"
    ],
-   "nota": "",
-   "portada": null,
+   "nota": "Nevera privada",
+   "portada": "assets/fotos/d-11tANbCajIKXYQNyDq4GRBEAqxp9fcAnO-67a84a92.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/d-11tANbCajIKXYQNyDq4GRBEAqxp9fcAnO-67a84a92.jpg",
+    "assets/fotos/d-11IHWF7S_GYQb79FjnEA1_icxwFhLKmY6-be1f4d4a.jpg"
+   ]
   },
   {
    "codigo": "TOR-23-H4",
@@ -473,9 +455,12 @@
     "Se requiere estabilidad laboral"
    ],
    "nota": "",
-   "portada": null,
+   "portada": "assets/fotos/d-1MIN8rnc9Z-geBMDP-MmWTyHZRPIZFsM5-f70767de.jpg",
    "video": null,
-   "fotos": []
+   "fotos": [
+    "assets/fotos/d-1MIN8rnc9Z-geBMDP-MmWTyHZRPIZFsM5-f70767de.jpg",
+    "assets/fotos/d-1zn73_AHaZriuNg6TGTOcdB3qeXoadhnH-8f55e41b.jpg"
+   ]
   },
   {
    "codigo": "VIL-01-H1",
