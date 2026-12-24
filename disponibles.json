@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T18:33",
+ "generado": "2026-12-24T05:16",
  "whatsapp": "34695439984",
  "unidades": [
   {
@@ -10,7 +10,7 @@
    "calle": "C/ Conrado del Campo",
    "precio": 325.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -36,7 +36,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 345.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -70,7 +70,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 315.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -104,7 +104,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -139,7 +139,7 @@
    "calle": "C/ Gabriel Miró",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -173,7 +173,7 @@
    "calle": "C/ Pi y Margall",
    "precio": 260.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -209,7 +209,7 @@
    "calle": "Av. de la Constitución",
    "precio": 650.0,
    "gastos": null,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [],
    "nota": "2 Habitaciones , Piscina , Ascensor",
@@ -236,9 +236,9 @@
    "ciudad": "Formentera del Segura",
    "zona": "",
    "calle": "C/ Región de Murcia",
-   "precio": 580.0,
+   "precio": 600.0,
    "gastos": null,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [],
    "nota": "1 Habitacion, Piscina , Solarium Privado",
@@ -267,7 +267,7 @@
    "calle": "C/ Lluís Vives",
    "precio": 285.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -296,7 +296,7 @@
    "calle": "C/ Yecla",
    "precio": 300.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -322,7 +322,7 @@
    "calle": "C/ Cruz",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -349,7 +349,7 @@
    "calle": "Av. Dr. Gregorio Marañón",
    "precio": 290.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -374,7 +374,7 @@
    "calle": "C/ Mar Baltico",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -398,7 +398,7 @@
    "calle": "C/ Mar Baltico",
    "precio": 320.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -422,7 +422,7 @@
    "calle": "C/ Mar Baltico",
    "precio": 330.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -446,7 +446,7 @@
    "calle": "C/ Mar Baltico",
    "precio": 300.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -470,7 +470,7 @@
    "calle": "C/ Canalejas",
    "precio": 400.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -500,7 +500,7 @@
    "calle": "C/ Canalejas",
    "precio": 425.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -531,7 +531,7 @@
    "calle": "C/ Canalejas",
    "precio": 425.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -561,7 +561,7 @@
    "calle": "C/ Canalejas",
    "precio": 450.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
@@ -591,7 +591,7 @@
    "calle": "C/ Canalejas",
    "precio": 390.0,
    "gastos": 55,
-   "disponible_desde": "2026-12-23",
+   "disponible_desde": "2026-12-24",
    "estado": "disponible",
    "condiciones": [
     "Posibilidad de parejas",
